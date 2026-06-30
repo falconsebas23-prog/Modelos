@@ -1,0 +1,26 @@
+{
+  "name": "modelos",
+  "version": "1.0.0",
+  "description": "Actividad 2",
+  "homepage": "https://github.com/falconsebas23-prog/Modelos#readme",
+  "bugs": {
+    "url": "https://github.com/falconsebas23-prog/Modelos/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/falconsebas23-prog/Modelos.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon project/app.js",
+    "dev": "npx nodemon project/app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
